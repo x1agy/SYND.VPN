@@ -1,0 +1,21 @@
+.loginPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #070b16, #0f1830);
+}
+
+.loginCard {
+  width: 420px;
+  text-align: center;
+  border: 1px solid #7c3aed;
+  background: rgba(15, 24, 48, 0.95);
+}
+
+.loginButton {
+  margin-top: 24px;
+  width: 100%;
+  background: linear-gradient(45deg, #7c3aed, #22d3ee);
+  border: none;
+}
